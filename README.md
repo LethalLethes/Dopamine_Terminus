@@ -42,7 +42,7 @@ This fork integrates the **Terminus** Apple Neural Engine (ANE) kernel read/writ
 
 ### Building via GitHub Actions
 
-Trigger the included workflow in **Actions → `Dopamine: build and upload`** (`.github/workflows/main.yml`), which provisions `macos-latest`, Xcode, Procursus, Theos, `trustcache`, bootstraps, and builds via `gmake NIGHTLY=1`.
+Trigger the included workflow in **Actions → `Dopamine: build and upload`** (`.github/workflows/main.yml`), which provisions `macos-26-intel`, Xcode, Procursus, Theos, `trustcache`, bootstraps, and builds via `gmake NIGHTLY=1`.
 
 ---
 
