@@ -37,7 +37,7 @@ This fork integrates the **Terminus** Apple Neural Engine (ANE) kernel read/writ
 ## Build Requirements
 
 - **macOS**: **macOS Sonoma 14.5+** or **macOS Sequoia 15.x** *(earlier macOS releases such as Big Sur / Monterey / Ventura are not supported)*.
-- **Xcode**: **Xcode 16.0+** (recommended **Xcode 16.2 – 16.4** or `latest-stable`), required by `objectVersion = 70` (`PBXFileSystemSynchronizedRootGroup`) and deployment target `26.1`.
+- **Xcode**: **Xcode 26.2** for the included workflow. The Terminus kernel structures are checked against the 24B156 layout, so using the latest SDK can fail those compile-time checks.
 - **Toolchain**: `Theos`, `Procursus` (`ldid`, `trustcache`, `findutils`, `coreutils`, `sed`), `gmake`, and `libarchive`.
 
 ### Building via GitHub Actions
