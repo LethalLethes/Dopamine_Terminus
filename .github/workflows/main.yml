@@ -19,10 +19,6 @@ on:
     - cron: '0 0 28 9 *'
     - cron: '0 0 27 12 *'
 
-concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: true
-
 jobs:
   build:
     runs-on: macos-26
