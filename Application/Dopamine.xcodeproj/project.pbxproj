@@ -873,8 +873,8 @@
 				exploit/utils.c,
 				exploit/utils.h,
 				Info.plist,
-				third_party/libgrabkernel2/LICENSE,
-				third_party/partial/LICENSE,
+				third_party/libgrabkernel2/LICENSE-libgrabkernel2.txt,
+				third_party/partial/LICENSE-partial.txt,
 			);
 			target = 2F11A313301BFDAE00C1C9F0 /* momentarius */;
 		};
@@ -1047,8 +1047,8 @@
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
-				third_party/libgrabkernel2/LICENSE,
-				third_party/partial/LICENSE,
+				third_party/libgrabkernel2/LICENSE-libgrabkernel2.txt,
+				third_party/partial/LICENSE-partial.txt,
 			);
 			publicHeaders = (
 				terminus.h,
